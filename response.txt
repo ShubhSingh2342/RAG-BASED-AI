@@ -1,0 +1,7 @@
+You want to know about the specific topic of forms and input tags in HTML.
+
+In your Sigma Web Development course, this topic is covered in Video 7. You can find it by navigating to the video playlist for Video 7. The start time for this topic is around 0 seconds, but don't worry if you're having trouble finding it - you can also try searching for "forms and input tags in HTML" on your course platform to take you directly to that section.
+
+In Video 7, you'll learn what forms are, the purpose of using them, and how they work with the input tag. You'll also discover different types of input tags, such as text, date, phone number, and more. The video also covers best practices for creating effective forms.
+
+If you have any further questions or need clarification on this topic, feel free to ask!
